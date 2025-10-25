@@ -1,1 +1,2 @@
 Welcome to the TermXTuneFiles wiki!
+Trying to create articles and whatnot, there are pages i am adding on the right side to try and use for parts and whatnot, would be cool to get them underneath this thing, bare, bear, bier with me here while i try and stumble though this
