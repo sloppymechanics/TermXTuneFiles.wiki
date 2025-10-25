@@ -1,6 +1,3 @@
-
-here is where i will do the photos and links and shit for the map from the other wiki and see how it looks
-If you have the newest version of Terminator V3 software, I have tested this drop down sensor as being 100% accurate 0-30psi with 3 sensors and 2 mechanical gauges confirming.
-
-adding link to michigan motorsports and also tossing in their identification photos
-
+![GM_25203477_2__33557](https://github.com/user-attachments/assets/bfa2b0b9-23cd-4da4-873b-785f572cb4ef)
+![GM_25203477_5__12613](https://github.com/user-attachments/assets/8caa0e8c-50ce-4fe9-af9e-d01560bdfdc0)
+![GM_25203477_9__43266](https://github.com/user-attachments/assets/bd0ed292-b6a1-43b6-b290-02ed1a87b3ef)
